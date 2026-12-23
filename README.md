@@ -2,7 +2,7 @@
 
 **Deutsch** | [English](#english)
 
-Diagnose für Windows-PCs: Temperaturen, Takt, Treiber, Abstürze, Ruckler und Benchmarks, auf Wunsch mit Zugang für KI-Programme wie Claude.
+Diagnose für Windows-PCs: Temperaturen, Takt, Treiber, Abstürze, Ruckler und Benchmarks, auf Wunsch mit Zugang für KI-Programme.
 
 **[Neueste Version herunterladen](https://github.com/DeQX/SysPulse-Download/releases/latest)** (`SysPulse-Setup-….exe`)
 
@@ -22,13 +22,13 @@ Den Sensortreiber [PawnIO](https://github.com/namazso/PawnIO.Setup) lädt das Se
 
 ## Entwicklung mit KI
 
-SysPulse wird mit Hilfe von KI entwickelt: Programmcode und Texte entstehen zusammen mit Claude von Anthropic.
+SysPulse wird mit Hilfe von KI entwickelt: Programmcode und Texte entstehen zusammen mit verschiedenen KI-Programmen.
 
 ---
 
 ## English
 
-Diagnostics for Windows PCs: temperatures, clock speeds, drivers, crashes, stutters and benchmarks, with optional access for AI apps such as Claude. The program itself is currently in German only.
+Diagnostics for Windows PCs: temperatures, clock speeds, drivers, crashes, stutters and benchmarks, with optional access for AI apps. The program itself is currently in German only.
 
 **[Download the latest version](https://github.com/DeQX/SysPulse-Download/releases/latest)** (`SysPulse-Setup-….exe`)
 
@@ -48,4 +48,4 @@ If you choose to install it, the setup downloads the [PawnIO](https://github.com
 
 ### Developed with AI
 
-SysPulse is developed with the help of AI: code and texts are created together with Claude by Anthropic.
+SysPulse is developed with the help of AI: code and texts are created together with various AI tools.
