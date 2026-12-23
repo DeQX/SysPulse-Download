@@ -21,3 +21,5 @@ Den Sensortreiber [PawnIO](https://github.com/namazso/PawnIO.Setup) lädt das Se
 ## Entwicklung mit KI
 
 SysPulse wird mit Hilfe von KI entwickelt: Programmcode und Texte entstehen zusammen mit Claude von Anthropic.
+
+**English:** SysPulse is developed with the help of AI: code and texts are created together with Claude by Anthropic.
