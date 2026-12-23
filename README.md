@@ -2,7 +2,7 @@
 
 **Deutsch** | [English](#english)
 
-Diagnose für Windows-PCs: Temperaturen, Takt, Treiber, Abstürze, Ruckler und Benchmarks, auf Wunsch mit Zugang für KI-Programme.
+Diagnose für Windows-PCs: Temperaturen, Takt, Treiber, Abstürze, Ruckler und Benchmarks, auf Wunsch mit Zugang für KI-Programme. In 33 Sprachen, passend zur Sprache von Windows.
 
 **[Neueste Version herunterladen](https://github.com/DeQX/SysPulse-Download/releases/latest)** (`SysPulse-Setup-….exe`)
 
@@ -28,7 +28,7 @@ SysPulse wird mit Hilfe von KI entwickelt: Programmcode und Texte entstehen zusa
 
 ## English
 
-Diagnostics for Windows PCs: temperatures, clock speeds, drivers, crashes, stutters and benchmarks, with optional access for AI apps. The program itself is currently in German only.
+Diagnostics for Windows PCs: temperatures, clock speeds, drivers, crashes, stutters and benchmarks, with optional access for AI apps. Available in 33 languages, following the language of Windows.
 
 **[Download the latest version](https://github.com/DeQX/SysPulse-Download/releases/latest)** (`SysPulse-Setup-….exe`)
 
