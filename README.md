@@ -1,12 +1,14 @@
-# SysPulse
+# SysPulse heißt jetzt HWMedic
 
 **Deutsch** | [English](#english)
 
+**Alles Weitere gibt es auf der neuen Seite: [HWMedic](https://github.com/DeQX/HWMedic).**
+
+Du hast SysPulse schon installiert? Dann musst du nichts tun: Es bietet dir das Update auf HWMedic von selbst an, und deine Einstellungen und Messwerte bleiben erhalten. Diese alte Seite bleibt nur dafür bestehen.
+
 Diagnose für Windows-PCs: Temperaturen, Takt, Treiber, Abstürze, Ruckler und Benchmarks, auf Wunsch mit Zugang für KI-Programme. In 33 Sprachen, passend zur Sprache von Windows.
 
-**[Neueste Version herunterladen](https://github.com/DeQX/SysPulse-Download/releases/latest)** (`SysPulse-Setup-….exe`)
-
-Einmal installieren reicht: SysPulse fragt danach selbst, wenn es eine neue Version gibt. Vorabversion für Tester, ab Windows 10 (1809), 64 Bit.
+**[HWMedic herunterladen](https://github.com/DeQX/HWMedic/releases/latest)**
 
 Hier liegen nur die fertigen Setups. `update.json` und `update.json.sig` braucht SysPulse, um Updates zu erkennen und ihre Echtheit zu prüfen.
 
@@ -28,11 +30,13 @@ SysPulse wird mit Hilfe von KI entwickelt: Programmcode und Texte entstehen zusa
 
 ## English
 
+**SysPulse is now called HWMedic. Everything else is on the new page: [HWMedic](https://github.com/DeQX/HWMedic).**
+
+Already have SysPulse installed? Then there is nothing to do: it offers you the update to HWMedic by itself, and your settings and readings are kept. This old page only stays for that purpose.
+
 Diagnostics for Windows PCs: temperatures, clock speeds, drivers, crashes, stutters and benchmarks, with optional access for AI apps. Available in 33 languages, following the language of Windows.
 
-**[Download the latest version](https://github.com/DeQX/SysPulse-Download/releases/latest)** (`SysPulse-Setup-….exe`)
-
-You only need to install it once: after that, SysPulse asks you when a new version is available. Preview version for testers, Windows 10 (1809) or later, 64-bit.
+**[Download HWMedic](https://github.com/DeQX/HWMedic/releases/latest)**
 
 This repository only contains the finished installers. SysPulse uses `update.json` and `update.json.sig` to detect updates and verify that they are genuine.
 
