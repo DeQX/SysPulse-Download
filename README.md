@@ -1,0 +1,19 @@
+# SysPulse
+
+Diagnose für Windows-PCs: Temperaturen, Takt, Treiber, Abstürze, Ruckler und Benchmarks, auf Wunsch mit Zugang für KI-Programme wie Claude.
+
+**[Neueste Version herunterladen](https://github.com/DeQX/SysPulse-Download/releases/latest)** (`SysPulse-Setup-….exe`)
+
+Einmal installieren reicht: SysPulse fragt danach selbst, wenn es eine neue Version gibt. Vorabversion für Tester, ab Windows 10 (1809), 64 Bit.
+
+Hier liegen nur die fertigen Setups. `update.json` und `update.json.sig` braucht SysPulse, um Updates zu erkennen und ihre Echtheit zu prüfen.
+
+## Fremde Bestandteile
+
+SysPulse enthält unverändert:
+
+- [LibreHardwareMonitorLib](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) (MPL-2.0, Quellcode unter dem Link)
+- [.NET](https://github.com/dotnet/runtime), [TraceEvent](https://github.com/microsoft/perfview), [Vortice.Windows](https://github.com/amerkoleci/Vortice.Windows) (MIT)
+- [HidSharp](https://www.nuget.org/packages/HidSharp) (Apache-2.0), [SQLite](https://www.sqlite.org/) (gemeinfrei)
+
+Den Sensortreiber [PawnIO](https://github.com/namazso/PawnIO.Setup) lädt das Setup auf Wunsch direkt vom Hersteller.
