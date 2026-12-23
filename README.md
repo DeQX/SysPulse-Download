@@ -17,3 +17,7 @@ SysPulse enthält unverändert:
 - [HidSharp](https://www.nuget.org/packages/HidSharp) (Apache-2.0), [SQLite](https://www.sqlite.org/) (gemeinfrei)
 
 Den Sensortreiber [PawnIO](https://github.com/namazso/PawnIO.Setup) lädt das Setup auf Wunsch direkt vom Hersteller.
+
+## Entwicklung mit KI
+
+SysPulse wird mit Hilfe von KI entwickelt: Programmcode und Texte entstehen zusammen mit Claude von Anthropic.
